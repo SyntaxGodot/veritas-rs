@@ -1,9 +1,30 @@
+# Rust build artifacts
 /target
-Cargo.lock
+
+# Environment
 .env
+
+# Logs
 *.log
+
+# Temp files
 *.tmp
+
+# IDE
 .idea/
 .vscode/
+
+# OS
 .DS_Store
+Thumbs.db
+
+# Python (generator scripts, if any)
 __pycache__/
+*.pyc
+
+# Verification output (regenerable)
+results/
+
+# NOTE: Cargo.lock IS committed on purpose.
+# This is a workspace that ships binaries (`veritas` CLI),
+# so we pin the dependency graph for reproducible builds.
