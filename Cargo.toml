@@ -1,38 +1,63 @@
-[workspace]
-resolver = "2"
 
-members = [
-    "crates/veritas-core",
-    "crates/veritas-engine",
-    "crates/veritas-gradient",
-    "crates/veritas-data",
-    "crates/veritas-numerical",
-    "crates/veritas-metamorphic",
-    "crates/veritas-reproducibility",
-    "crates/veritas-drift",
-    "crates/veritas-artifact",
-    "crates/veritas-statistics",
-    "crates/veritas-diagnostics",
-    "crates/veritas-storage",
-    "crates/veritas-runtime",
-    "crates/veritas-api",
-    "crates/veritas-cli",
-    "crates/veritas-report",
-    "interfaces/rust-sdk"
-]
+[workspace]
+resolver = "3"
+members = ["crates/*"]
 
 [workspace.package]
 version = "0.1.0"
 edition = "2024"
 license = "Apache-2.0"
+rust-version = "1.85"
 authors = ["VERITAS-RS Contributors"]
+repository = "https://github.com/YOUR_USERNAME/veritas-rs"
+description = "A Rust-native framework for machine learning verification, reliability, and scientific reproducibility."
+keywords = ["machine-learning", "verification", "reliability", "reproducibility"]
+categories = ["science", "development-tools"]
 
 [workspace.dependencies]
+# Serialization
 serde = { version = "1", features = ["derive"] }
 serde_json = "1"
+toml = "0.8"
+
+# Error handling
 thiserror = "2"
 anyhow = "1"
-tracing = "0.1"
-tokio = { version = "1", features = ["full"] }
+
+# CLI
 clap = { version = "4", features = ["derive"] }
-toml = "0.8"
+
+# Observability
+tracing = "0.1"
+tracing-subscriber = { version = "0.3", features = ["env-filter"] }
+
+# Integrity
+blake3 = "1"
+
+# Async runtime
+tokio = { version = "1", features = ["full"] }
+
+# Testing
+proptest = "1"
+
+[workspace.lints.rust]
+unsafe_code = "forbid"
+missing_docs = "warn"
+
+[workspace.lints.clippy]
+all = "warn"
+pedantic = "warn"
+
+[profile.dev]
+opt-level = 0
+debug = true
+
+[profile.release]
+opt-level = 3
+lto = "thin"
+codegen-units = 1
+strip = "symbols"
+
+[profile.bench]
+inherits = "release"
+debug = true
