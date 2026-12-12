@@ -1,0 +1,5 @@
+cff-version: 1.2.0
+message: "If you use VERITAS-RS, please cite the project."
+title: "VERITAS-RS"
+type: software
+license: Apache-2.0

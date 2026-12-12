@@ -1,0 +1,12 @@
+[experiment]
+name = "veritas-research-experiment"
+seed = 42
+
+[verification]
+gradient = true
+numerical = true
+metamorphic = true
+reproducibility = true
+
+[statistics]
+confidence_level = 0.95

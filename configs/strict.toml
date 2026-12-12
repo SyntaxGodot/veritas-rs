@@ -1,0 +1,12 @@
+[verification]
+gradient = true
+numerical = true
+data_integrity = true
+metamorphic = true
+reproducibility = true
+drift = true
+artifact = true
+
+[report]
+format = "json"
+strict = true

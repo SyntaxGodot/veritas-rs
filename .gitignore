@@ -1,0 +1,9 @@
+/target
+Cargo.lock
+.env
+*.log
+*.tmp
+.idea/
+.vscode/
+.DS_Store
+__pycache__/

@@ -1,0 +1,16 @@
+[project]
+name = "VERITAS-RS"
+version = "0.1.0"
+
+[verification]
+gradient = true
+numerical = true
+data_integrity = true
+metamorphic = true
+reproducibility = true
+drift = true
+artifact = true
+
+[report]
+format = "json"
+output = "results/"

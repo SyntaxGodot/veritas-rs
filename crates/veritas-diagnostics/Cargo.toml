@@ -1,0 +1,11 @@
+[package]
+name = "veritas-diagnostics"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+veritas-core = { path = "../veritas-core" }
+veritas-statistics = { path = "../veritas-statistics" }
+serde.workspace = true
+thiserror.workspace = true
