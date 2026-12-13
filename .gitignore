@@ -1,30 +1,77 @@
-# Rust build artifacts
-/target
 
-# Environment
+# Rust build artifacts
+/target/
+**/target/
+
+# Cargo
+# Keep Cargo.lock tracked for reproducible application builds.
+
+# Rust analyzer
+rust-project.json
+
+# IDEs and editors
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Operating system
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Environment variables and secrets
 .env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets/
+credentials/
 
 # Logs
 *.log
+logs/
 
-# Temp files
+# Temporary files
 *.tmp
+*.bak
+*.old
+*.orig
 
-# IDE
-.idea/
-.vscode/
+# Coverage and profiling
+/coverage/
+/.profraw
+*.profdata
+tarpaulin-report.html
+lcov.info
 
-# OS
-.DS_Store
-Thumbs.db
+# Benchmark outputs
+/criterion/
+/benchmark-results/
+/benchmarks/results/
 
-# Python (generator scripts, if any)
+# Experiment outputs
+/experiments/results/
+/experiments/checkpoints/
+/experiments/logs/
+
+# Local datasets (keep documentation and placeholders)
+ /datasets/local/
+ /datasets/private/
+ /datasets/raw/
+*.parquet
+*.arrow
+*.safetensors
+*.bin
+
+# Python temporary files (research tooling)
 __pycache__/
-*.pyc
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
 
-# Verification output (regenerable)
-results/
-
-# NOTE: Cargo.lock IS committed on purpose.
-# This is a workspace that ships binaries (`veritas` CLI),
-# so we pin the dependency graph for reproducible builds.
+# Generated documentation
+/docs/generated/
