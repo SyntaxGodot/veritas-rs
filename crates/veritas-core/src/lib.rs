@@ -1,6 +1,32 @@
-//! veritas-core: VERITAS-RS subsystem.
 
-/// Returns the subsystem name.
-pub fn subsystem_name() -> &'static str {
-    "veritas-core"
-}
+#![forbid(unsafe_code)]
+#![warn(missing_docs)]
+//! Core types and contracts for VERITAS-RS.
+//!
+//! This crate provides the foundational data structures used by
+//! machine learning reliability verification components.
+
+/// Shared configuration structures.
+pub mod config;
+
+/// Shared error types.
+pub mod error;
+
+/// Shared verification types and result structures.
+pub mod types;
+
+pub use config::VerificationConfig;
+pub use error::{VeritasError, VeritasResult};
+pub use types::{
+    ReliabilityDimension,
+    ReliabilityReport,
+    VerificationFinding,
+    VerificationResult,
+    VerificationStatus,
+};
+
+/// Current core crate version.
+pub const VERSION: &str = env!("CARGO_PKG_VERSION");
+
+/// Name of the VERITAS-RS project.
+pub const PROJECT_NAME: &str = "VERITAS-RS";
