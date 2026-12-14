@@ -59,7 +59,6 @@ fn chain_serialization_roundtrip_preserves_integrity() {
 fn modified_event_is_detected() {
     let mut chain = create_chain();
 
-    chain.events_mut_for_testing();
 
     // Tampering tests are performed through serialized data below.
     let mut value: serde_json::Value =
