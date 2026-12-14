@@ -116,3 +116,7 @@ pub use signed_checkpoint::{SignedCheckpointError, SignedEventCheckpoint};
 pub mod ed25519_provider;
 
 pub use ed25519_provider::{Ed25519CheckpointSigner, Ed25519CheckpointVerifier};
+
+pub mod trusted_keys;
+
+pub use trusted_keys::{TrustedKeyError, TrustedKeyRecord, TrustedKeyRegistry, TrustedKeyStatus, TRUSTED_KEY_SCHEMA_VERSION};
