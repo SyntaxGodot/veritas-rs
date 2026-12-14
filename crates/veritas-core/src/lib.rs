@@ -11,7 +11,7 @@ pub mod config;
 
 /// Shared error types.
 pub mod error;
-
+pub mod validation;
 /// Shared verification types and result structures.
 pub mod types;
 
@@ -24,6 +24,7 @@ pub use types::{
     VerificationResult,
     VerificationStatus,
 };
+
 pub use config::{
     ExecutionConfig,
     NumericalConfig,
