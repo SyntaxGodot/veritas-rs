@@ -164,3 +164,7 @@ pub use generation_state_archive::{GenerationStateArchive, GenerationStateArchiv
 pub mod generation_archive_audit;
 
 pub use generation_archive_audit::{audit_generation_archive, GenerationArchiveAudit};
+
+pub mod generation_archive_policy;
+
+pub use generation_archive_policy::{ArchivePolicyFinding, ArchivePolicyReport, ArchivePolicySeverity, GenerationArchivePolicy};
