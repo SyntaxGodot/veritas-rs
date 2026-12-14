@@ -20,7 +20,7 @@ pub mod manifest;
 /// Shared verification types and result structures.
 pub mod types;
 pub mod serialization;
-
+pub mod clock;
 pub use config::VerificationConfig;
 pub use error::{VeritasError, VeritasResult};
 pub use types::{
@@ -29,6 +29,12 @@ pub use types::{
     VerificationFinding,
     VerificationResult,
     VerificationStatus,
+};
+pub use clock::{
+    Clock,
+    Stopwatch,
+    SystemClock,
+    duration_to_millis,
 };
 pub use serialization::{
     DocumentEnvelope,
