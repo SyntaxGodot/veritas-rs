@@ -17,3 +17,6 @@ thiserror.workspace = true
 blake3.workspace = true
 [dev-dependencies]
 serde_json.workspace = true
+
+# Cryptographic signatures for authenticated verification checkpoints.
+ed25519-dalek = "2"
