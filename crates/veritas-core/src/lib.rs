@@ -24,7 +24,11 @@ pub use types::{
     VerificationResult,
     VerificationStatus,
 };
-
+pub use config::{
+    ExecutionConfig,
+    NumericalConfig,
+    VerificationConfig,
+};
 /// Current core crate version.
 pub const VERSION: &str = env!("CARGO_PKG_VERSION");
 
