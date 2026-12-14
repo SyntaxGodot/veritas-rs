@@ -1,10 +1,17 @@
+
 [package]
 name = "veritas-metamorphic"
 version.workspace = true
 edition.workspace = true
 license.workspace = true
+rust-version.workspace = true
+authors.workspace = true
+description = "Metamorphic testing and behavioral verification for VERITAS-RS."
+repository.workspace = true
+
+[lints]
+workspace = true
 
 [dependencies]
-veritas-core = { path = "../veritas-core" }
 serde.workspace = true
-thiserror.workspace = true
+veritas-core = { path = "../veritas-core" }
