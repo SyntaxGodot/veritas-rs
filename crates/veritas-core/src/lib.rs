@@ -140,3 +140,7 @@ pub use key_management::{KeyManagementError, KeyManagementService};
 pub mod key_management_storage;
 
 pub use key_management_storage::{KeyManagementSnapshot, KeyManagementStorageError, KEY_MANAGEMENT_SCHEMA_VERSION};
+
+pub mod key_management_integrity;
+
+pub use key_management_integrity::{SnapshotIntegrity, SnapshotIntegrityError, SNAPSHOT_INTEGRITY_VERSION};
