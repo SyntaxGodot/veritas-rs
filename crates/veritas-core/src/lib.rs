@@ -92,3 +92,7 @@ pub mod pipeline;
 pub mod pipeline_config;
 
 pub use pipeline_config::{PipelineConfig, PipelineConfigError};
+
+pub mod configured_pipeline;
+
+pub use configured_pipeline::{ConfiguredPipelineError, ConfiguredVerificationPipeline};
