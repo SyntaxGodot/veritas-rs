@@ -148,3 +148,7 @@ pub use key_management_integrity::{SnapshotIntegrity, SnapshotIntegrityError, SN
 pub mod authenticated_snapshot;
 
 pub use authenticated_snapshot::{AuthenticatedSnapshot, AuthenticatedSnapshotError, AUTHENTICATED_SNAPSHOT_VERSION};
+
+pub mod snapshot_generation;
+
+pub use snapshot_generation::{GenerationState, SnapshotGeneration, SnapshotGenerationError, SNAPSHOT_GENERATION_VERSION};
