@@ -15,6 +15,7 @@ keywords = ["machine-learning", "verification", "reliability", "reproducibility"
 categories = ["science", "development-tools"]
 
 [workspace.dependencies]
+ed25519-dalek = "2"
 # Serialization
 serde = { version = "1", features = ["derive"] }
 serde_json = "1"
