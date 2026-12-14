@@ -19,6 +19,7 @@ pub mod fingerprint;
 pub mod manifest;
 /// Shared verification types and result structures.
 pub mod types;
+pub mod serialization;
 
 pub use config::VerificationConfig;
 pub use error::{VeritasError, VeritasResult};
@@ -28,6 +29,14 @@ pub use types::{
     VerificationFinding,
     VerificationResult,
     VerificationStatus,
+};
+pub use serialization::{
+    DocumentEnvelope,
+    SERIALIZATION_VERSION,
+    from_json,
+    from_versioned_json,
+    to_json,
+    to_versioned_json,
 };
 pub use fingerprint::{
     Fingerprint,
