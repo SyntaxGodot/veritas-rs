@@ -13,11 +13,10 @@ fn result(
     dimension: ReliabilityDimension,
     status: VerificationStatus,
 ) -> VerificationResult {
-    VerificationResult::new(
+    VerificationResult {
         dimension,
         status,
-        "Integration test result".to_string(),
-    )
+    }
 }
 
 fn config_with_dimensions(
