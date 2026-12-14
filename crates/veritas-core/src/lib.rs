@@ -128,3 +128,7 @@ pub use registry_verifier::{RegistryCheckpointVerifier, RegistryVerificationErro
 pub mod checkpoint_verification;
 
 pub use checkpoint_verification::{verify_signed_checkpoint, CheckpointVerificationError, CheckpointVerificationReport};
+
+pub mod key_rotation;
+
+pub use key_rotation::{KeyRotationError, KeyRotationLog, KeyRotationRecord, KEY_ROTATION_SCHEMA_VERSION};
