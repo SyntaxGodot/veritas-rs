@@ -100,3 +100,7 @@ pub use configured_pipeline::{ConfiguredPipelineError, ConfiguredVerificationPip
 pub mod pipeline_events;
 
 pub use pipeline_events::{PipelineEvent, PipelineEventError, PipelineEventKind, PipelineEventLog, PIPELINE_EVENT_SCHEMA_VERSION};
+
+pub mod event_chain;
+
+pub use event_chain::{ChainedEvent, EventChain, EventChainError, EventHash};
