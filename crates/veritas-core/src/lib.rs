@@ -88,3 +88,7 @@ pub const VERSION: &str = env!("CARGO_PKG_VERSION");
 pub const PROJECT_NAME: &str = "VERITAS-RS";
 
 pub mod pipeline;
+
+pub mod pipeline_config;
+
+pub use pipeline_config::{PipelineConfig, PipelineConfigError};
