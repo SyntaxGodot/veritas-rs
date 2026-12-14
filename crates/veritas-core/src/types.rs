@@ -7,7 +7,18 @@ use serde_json::Value;
 use std::collections::BTreeMap;
 
 /// The six dimensions evaluated by VERITAS-RS.
-#[derive(Debug, Clone, Copy, PartialEq, Eq, Hash, Serialize, Deserialize)]
+#[derive(
+    Debug,
+    Clone,
+    Copy,
+    PartialEq,
+    Eq,
+    PartialOrd,
+    Ord,
+    Hash,
+    Serialize,
+    Deserialize,
+)]
 #[serde(rename_all = "snake_case")]
 pub enum ReliabilityDimension {
     /// Validity and consistency of model gradients.
