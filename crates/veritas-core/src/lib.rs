@@ -136,3 +136,7 @@ pub use key_rotation::{KeyRotationError, KeyRotationLog, KeyRotationRecord, KEY_
 pub mod key_management;
 
 pub use key_management::{KeyManagementError, KeyManagementService};
+
+pub mod key_management_storage;
+
+pub use key_management_storage::{KeyManagementSnapshot, KeyManagementStorageError, KEY_MANAGEMENT_SCHEMA_VERSION};
