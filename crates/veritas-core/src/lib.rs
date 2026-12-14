@@ -25,6 +25,7 @@ pub mod provenance;
 pub mod types;
 pub mod serialization;
 pub mod clock;
+pub mod resource;
 
 pub use provenance::Provenance;
 pub use config::VerificationConfig;
@@ -37,6 +38,14 @@ pub use types::{
     VerificationResult,
     VerificationStatus,
 };
+
+pub use resource::{
+    ResourceLimits,
+    ResourceUsage,
+    ResourceViolation,
+};
+
+
 pub use clock::{
     Clock,
     Stopwatch,
