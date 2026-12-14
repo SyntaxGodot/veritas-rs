@@ -16,6 +16,7 @@ pub mod error;
 pub mod validation;
 pub mod metrics;
 pub mod fingerprint;
+pub mod manifest;
 /// Shared verification types and result structures.
 pub mod types;
 
@@ -33,6 +34,12 @@ pub use fingerprint::{
     fingerprint_bytes,
     fingerprint_reader,
     fingerprint_serializable,
+};
+pub use manifest::{
+    ArtifactRecord,
+    EnvironmentMetadata,
+    ExperimentManifest,
+    MANIFEST_SCHEMA_VERSION,
 };
 pub use config::{
     ExecutionConfig,
