@@ -160,3 +160,7 @@ pub use generation_state_storage::{GenerationStateDocument, GenerationStateStora
 pub mod generation_state_archive;
 
 pub use generation_state_archive::{GenerationStateArchive, GenerationStateArchiveError};
+
+pub mod generation_archive_audit;
+
+pub use generation_archive_audit::{audit_generation_archive, GenerationArchiveAudit};
