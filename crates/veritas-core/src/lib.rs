@@ -96,3 +96,7 @@ pub use pipeline_config::{PipelineConfig, PipelineConfigError};
 pub mod configured_pipeline;
 
 pub use configured_pipeline::{ConfiguredPipelineError, ConfiguredVerificationPipeline};
+
+pub mod pipeline_events;
+
+pub use pipeline_events::{PipelineEvent, PipelineEventError, PipelineEventKind, PipelineEventLog, PIPELINE_EVENT_SCHEMA_VERSION};
