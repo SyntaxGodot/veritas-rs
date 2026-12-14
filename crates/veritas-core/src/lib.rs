@@ -172,3 +172,7 @@ pub use generation_archive_policy::{ArchivePolicyFinding, ArchivePolicyReport, A
 pub mod generation_archive_policy_engine;
 
 pub use generation_archive_policy_engine::{GenerationArchiveEvaluation, GenerationArchivePolicyEngine};
+
+pub mod generation_archive_cli;
+
+pub use generation_archive_cli::{evaluate_from_cli, format_cli_report, GenerationArchiveCliError, GenerationArchiveCliOptions};
