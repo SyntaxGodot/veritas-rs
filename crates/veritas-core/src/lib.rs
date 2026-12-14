@@ -18,12 +18,14 @@ pub mod metrics;
 pub mod fingerprint;
 pub mod manifest;
 pub mod experiment;
+pub mod identifier;
 /// Shared verification types and result structures.
 pub mod types;
 pub mod serialization;
 pub mod clock;
 pub use config::VerificationConfig;
 pub use error::{VeritasError, VeritasResult};
+pub use identifier::{IdentifierKind, VeritasId};
 pub use types::{
     ReliabilityDimension,
     ReliabilityReport,
