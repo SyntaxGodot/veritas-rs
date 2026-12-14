@@ -86,3 +86,5 @@ pub const VERSION: &str = env!("CARGO_PKG_VERSION");
 
 /// Name of the VERITAS-RS project.
 pub const PROJECT_NAME: &str = "VERITAS-RS";
+
+pub mod pipeline;
