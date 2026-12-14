@@ -15,3 +15,6 @@ workspace = true
 [dependencies]
 serde.workspace = true
 veritas-core = { path = "../veritas-core" }
+
+
+[dev-dependencies]
