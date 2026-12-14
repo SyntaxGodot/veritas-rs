@@ -112,3 +112,7 @@ pub use event_checkpoint::{checkpoint_hash, EventCheckpoint, EventCheckpointErro
 pub mod signed_checkpoint;
 
 pub use signed_checkpoint::{SignedCheckpointError, SignedEventCheckpoint};
+
+pub mod ed25519_provider;
+
+pub use ed25519_provider::{Ed25519CheckpointSigner, Ed25519CheckpointVerifier};
