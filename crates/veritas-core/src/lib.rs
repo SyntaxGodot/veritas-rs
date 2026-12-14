@@ -15,6 +15,7 @@ pub mod thresholds;
 pub mod error;
 pub mod validation;
 pub mod metrics;
+pub mod fingerprint;
 /// Shared verification types and result structures.
 pub mod types;
 
@@ -27,7 +28,12 @@ pub use types::{
     VerificationResult,
     VerificationStatus,
 };
-
+pub use fingerprint::{
+    Fingerprint,
+    fingerprint_bytes,
+    fingerprint_reader,
+    fingerprint_serializable,
+};
 pub use config::{
     ExecutionConfig,
     NumericalConfig,
