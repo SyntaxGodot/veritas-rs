@@ -132,3 +132,7 @@ pub use checkpoint_verification::{verify_signed_checkpoint, CheckpointVerificati
 pub mod key_rotation;
 
 pub use key_rotation::{KeyRotationError, KeyRotationLog, KeyRotationRecord, KEY_ROTATION_SCHEMA_VERSION};
+
+pub mod key_management;
+
+pub use key_management::{KeyManagementError, KeyManagementService};
