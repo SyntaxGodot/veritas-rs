@@ -17,6 +17,7 @@ pub mod validation;
 pub mod metrics;
 pub mod fingerprint;
 pub mod manifest;
+pub mod experiment;
 /// Shared verification types and result structures.
 pub mod types;
 pub mod serialization;
@@ -35,6 +36,10 @@ pub use clock::{
     Stopwatch,
     SystemClock,
     duration_to_millis,
+};
+pub use experiment::{
+    Experiment,
+    ExperimentState,
 };
 pub use serialization::{
     DocumentEnvelope,
