@@ -8,3 +8,6 @@ license.workspace = true
 veritas-core = { path = "../veritas-core" }
 serde.workspace = true
 thiserror.workspace = true
+
+[dev-dependencies]
+proptest.workspace = true
