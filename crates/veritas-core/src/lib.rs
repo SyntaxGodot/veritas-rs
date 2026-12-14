@@ -168,3 +168,7 @@ pub use generation_archive_audit::{audit_generation_archive, GenerationArchiveAu
 pub mod generation_archive_policy;
 
 pub use generation_archive_policy::{ArchivePolicyFinding, ArchivePolicyReport, ArchivePolicySeverity, GenerationArchivePolicy};
+
+pub mod generation_archive_policy_engine;
+
+pub use generation_archive_policy_engine::{GenerationArchiveEvaluation, GenerationArchivePolicyEngine};
