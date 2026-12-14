@@ -144,3 +144,7 @@ pub use key_management_storage::{KeyManagementSnapshot, KeyManagementStorageErro
 pub mod key_management_integrity;
 
 pub use key_management_integrity::{SnapshotIntegrity, SnapshotIntegrityError, SNAPSHOT_INTEGRITY_VERSION};
+
+pub mod authenticated_snapshot;
+
+pub use authenticated_snapshot::{AuthenticatedSnapshot, AuthenticatedSnapshotError, AUTHENTICATED_SNAPSHOT_VERSION};
