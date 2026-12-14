@@ -21,6 +21,15 @@ pub use stability::{
     NumericalStatistics,
     check_numerical_stability,
 };
+/// Numerically stable mathematical utilities.
+pub mod stable_math;
+
+pub use stable_math::{
+    StableMathError,
+    stable_l2_norm,
+    stable_mean_absolute_error,
+    stable_relative_l2_error,
+};
 
 /// Version of the numerical verification API.
 pub const NUMERICAL_API_VERSION: u32 = 1;
