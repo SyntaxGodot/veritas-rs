@@ -12,6 +12,7 @@ pub mod config;
 /// Shared error types.
 pub mod error;
 pub mod validation;
+pub mod metrics;
 /// Shared verification types and result structures.
 pub mod types;
 
