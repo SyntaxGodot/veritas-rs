@@ -152,3 +152,7 @@ pub use authenticated_snapshot::{AuthenticatedSnapshot, AuthenticatedSnapshotErr
 pub mod snapshot_generation;
 
 pub use snapshot_generation::{GenerationState, SnapshotGeneration, SnapshotGenerationError, SNAPSHOT_GENERATION_VERSION};
+
+pub mod generation_state_storage;
+
+pub use generation_state_storage::{GenerationStateDocument, GenerationStateStorageError, GENERATION_STATE_STORAGE_VERSION};
