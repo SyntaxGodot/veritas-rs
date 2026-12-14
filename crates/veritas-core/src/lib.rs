@@ -104,3 +104,7 @@ pub use pipeline_events::{PipelineEvent, PipelineEventError, PipelineEventKind, 
 pub mod event_chain;
 
 pub use event_chain::{ChainedEvent, EventChain, EventChainError, EventHash};
+
+pub mod event_checkpoint;
+
+pub use event_checkpoint::{checkpoint_hash, EventCheckpoint, EventCheckpointError, EVENT_CHECKPOINT_SCHEMA_VERSION};
