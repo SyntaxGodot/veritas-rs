@@ -156,3 +156,7 @@ pub use snapshot_generation::{GenerationState, SnapshotGeneration, SnapshotGener
 pub mod generation_state_storage;
 
 pub use generation_state_storage::{GenerationStateDocument, GenerationStateStorageError, GENERATION_STATE_STORAGE_VERSION};
+
+pub mod generation_state_archive;
+
+pub use generation_state_archive::{GenerationStateArchive, GenerationStateArchiveError};
