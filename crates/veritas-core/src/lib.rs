@@ -10,6 +10,7 @@
 pub mod config;
 
 /// Shared error types.
+pub mod evidence;
 pub mod thresholds;
 pub mod error;
 pub mod validation;
