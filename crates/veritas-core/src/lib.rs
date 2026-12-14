@@ -124,3 +124,7 @@ pub use trusted_keys::{TrustedKeyError, TrustedKeyRecord, TrustedKeyRegistry, Tr
 pub mod registry_verifier;
 
 pub use registry_verifier::{RegistryCheckpointVerifier, RegistryVerificationError};
+
+pub mod checkpoint_verification;
+
+pub use checkpoint_verification::{verify_signed_checkpoint, CheckpointVerificationError, CheckpointVerificationReport};
