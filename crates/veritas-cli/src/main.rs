@@ -68,3 +68,5 @@ mod archive_integrity_report;
 mod archive_tamper_detection;
 
 mod audit_event;
+
+mod audit_event_validation;
