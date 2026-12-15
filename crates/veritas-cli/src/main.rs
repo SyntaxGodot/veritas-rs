@@ -52,3 +52,5 @@ fn main() {
 }
 
 mod archive_trust_policy;
+
+mod archive_key_metadata;
