@@ -50,3 +50,5 @@ fn main() {
         Commands::Security => println!("Running security checks..."),
     }
 }
+
+mod archive_trust_policy;
