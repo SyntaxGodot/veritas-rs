@@ -62,3 +62,5 @@ mod archive_signature_envelope;
 mod archive_signature_verification;
 
 mod archive_integrity_policy;
+
+mod archive_integrity_report;
