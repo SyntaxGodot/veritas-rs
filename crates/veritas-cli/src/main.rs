@@ -64,3 +64,5 @@ mod archive_signature_verification;
 mod archive_integrity_policy;
 
 mod archive_integrity_report;
+
+mod archive_tamper_detection;
