@@ -1,4 +1,18 @@
 use clap::{Parser, Subcommand};
+mod archive_cli_reporting;
+mod archive_cli_validation;
+mod archive_cli_config;
+mod archive_cli_config;
+mod archive_cli_snapshot;
+mod archive_exit_codes;
+mod archive_cli_diff;
+mod archive_json;
+mod archive_output;
+mod archive_cli_fingerprint;
+mod archive_cli_errors;
+mod archive_cli_verification;
+mod archive_cli_security;
+
 
 #[derive(Parser)]
 #[command(name = "veritas")]
@@ -16,6 +30,7 @@ enum Commands {
     Diagnose,
     Benchmark,
     Report,
+    Security,
 }
 
 fn main() {
@@ -28,5 +43,6 @@ fn main() {
         Commands::Diagnose => println!("Running diagnostics..."),
         Commands::Benchmark => println!("Running benchmarks..."),
         Commands::Report => println!("Generating report..."),
+        Commands::Security => println!("Running security checks..."),
     }
 }
