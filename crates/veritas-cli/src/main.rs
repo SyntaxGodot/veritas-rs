@@ -56,3 +56,5 @@ mod archive_trust_policy;
 mod archive_key_metadata;
 
 mod archive_key_validation;
+
+mod archive_signature_envelope;
