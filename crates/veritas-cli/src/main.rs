@@ -12,6 +12,10 @@ mod archive_cli_fingerprint;
 mod archive_cli_errors;
 mod archive_cli_verification;
 mod archive_cli_security;
+mod archive_canonical;
+mod archive_sha256;
+
+
 
 
 #[derive(Parser)]
