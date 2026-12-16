@@ -72,3 +72,5 @@ mod audit_event;
 mod audit_event_validation;
 
 mod audit_chain_checkpoint;
+
+mod reproducibility_fingerprint;
