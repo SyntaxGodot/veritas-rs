@@ -100,3 +100,5 @@ mod verification_gate;
 mod verification_gate_report;
 
 mod archive_import_validation;
+
+mod archive_export_validation;
