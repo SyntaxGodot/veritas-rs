@@ -80,3 +80,5 @@ mod reproducibility_comparison;
 mod reproducibility_report;
 
 mod deterministic_seed_policy;
+
+mod environment_snapshot;
