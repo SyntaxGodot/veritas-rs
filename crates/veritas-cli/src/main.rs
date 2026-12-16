@@ -96,3 +96,5 @@ mod policy_rule_validation;
 mod policy_bundle;
 
 mod verification_gate;
+
+mod verification_gate_report;
