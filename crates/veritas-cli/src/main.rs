@@ -86,3 +86,5 @@ mod environment_snapshot;
 mod dependency_lock_audit;
 
 mod execution_attestation;
+
+mod attestation_validation;
