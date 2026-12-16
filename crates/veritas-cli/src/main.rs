@@ -98,3 +98,5 @@ mod policy_bundle;
 mod verification_gate;
 
 mod verification_gate_report;
+
+mod archive_import_validation;
