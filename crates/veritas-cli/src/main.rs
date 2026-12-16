@@ -102,3 +102,5 @@ mod verification_gate_report;
 mod archive_import_validation;
 
 mod archive_export_validation;
+
+mod cli_security_options;
