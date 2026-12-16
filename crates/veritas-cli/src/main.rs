@@ -76,3 +76,5 @@ mod audit_chain_checkpoint;
 mod reproducibility_fingerprint;
 
 mod reproducibility_comparison;
+
+mod reproducibility_report;
