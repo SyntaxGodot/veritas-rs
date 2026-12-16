@@ -25,7 +25,7 @@ pub enum IdentifierKind {
 ///
 /// Examples:
 /// - `exp_001`
-— `ver_001`
+
 /// - `art_001`
 /// - `evd_001`
 #[derive(Debug, Clone, PartialEq, Eq, Hash, Serialize, Deserialize)]
