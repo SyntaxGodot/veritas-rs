@@ -110,3 +110,5 @@ mod cli_archive_verify_command;
 mod cli_archive_inspect_command;
 
 mod cli_audit_command;
+
+mod cli_reproducibility_command;
