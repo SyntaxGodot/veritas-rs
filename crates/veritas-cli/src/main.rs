@@ -104,3 +104,5 @@ mod archive_import_validation;
 mod archive_export_validation;
 
 mod cli_security_options;
+
+mod cli_archive_verify_command;
