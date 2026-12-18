@@ -176,3 +176,42 @@ pub use generation_archive_policy_engine::{GenerationArchiveEvaluation, Generati
 pub mod generation_archive_cli;
 
 pub use generation_archive_cli::{evaluate_from_cli, format_cli_report, GenerationArchiveCliError, GenerationArchiveCliOptions};
+
+// Audit checkpoints and cryptographic anchoring.
+pub mod audit_checkpoint;
+pub mod signed_audit_checkpoint;
+pub mod audit_anchor;
+pub mod anchor_provider;
+pub mod anchor_verification;
+
+// Anchor policies and evaluation.
+pub mod anchor_policy;
+pub mod anchor_policy_registry;
+pub mod anchor_policy_evaluator;
+
+// Anchor policy audit trail.
+pub mod anchor_policy_audit;
+pub mod anchor_policy_audit_store;
+pub mod anchor_policy_audit_export;
+pub mod anchor_policy_audit_import;
+pub mod anchor_policy_audit_archive;
+
+// Anchor policy audit retention.
+pub mod anchor_policy_audit_retention;
+pub mod anchor_policy_audit_retention_registry;
+pub mod anchor_policy_audit_retention_evaluator;
+pub mod anchor_policy_audit_retention_report;
+pub mod anchor_policy_audit_retention_report_store;
+pub mod anchor_policy_audit_retention_report_export;
+pub mod anchor_policy_audit_retention_report_import;
+pub mod anchor_policy_audit_retention_report_archive;
+pub mod anchor_policy_audit_retention_report_archive_store;
+pub mod anchor_policy_audit_retention_report_archive_registry;
+pub mod anchor_policy_audit_retention_report_archive_evaluator;
+
+// Archive evaluation reports.
+pub mod anchor_policy_audit_retention_report_archive_report;
+pub mod anchor_policy_audit_retention_report_archive_report_store;
+pub mod anchor_policy_audit_retention_report_archive_report_registry;
+pub mod anchor_policy_audit_retention_report_archive_report_evaluator;
+pub mod anchor_policy_audit_retention_report_archive_report_export;
