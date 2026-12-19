@@ -151,3 +151,12 @@ impl ManifestAuditBatchChain {
             .collect()
     }
 }
+
+impl ManifestAuditBatchChain {
+    /// Reconstructs a chain from imported entries.
+    ///
+    /// Call `validate()` after construction to verify its links and digests.
+    pub fn from_entries(entries: Vec<ManifestAuditBatchChainEntry>) -> Self {
+        Self { entries }
+    }
+}
