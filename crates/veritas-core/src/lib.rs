@@ -79,7 +79,6 @@ pub use manifest::{
 pub use config::{
     ExecutionConfig,
     NumericalConfig,
-    VerificationConfig,
 };
 /// Current core crate version.
 pub const VERSION: &str = env!("CARGO_PKG_VERSION");
@@ -216,3 +215,15 @@ pub mod anchor_policy_audit_retention_report_archive_report_registry;
 pub mod anchor_policy_audit_retention_report_archive_report_evaluator;
 pub mod anchor_policy_audit_retention_report_archive_report_export;
 pub mod anchor_policy_audit_retention_report_archive_report_import_evaluation_export_evaluation_report_export_archive_interchange_evaluation_export_archive_manifest_registry;
+
+// Manifest audit batch subsystem.
+pub mod manifest_audit_metrics;
+pub mod manifest_audit_metrics_collector;
+pub mod manifest_audit_batch;
+pub mod manifest_audit_batch_validator;
+pub mod manifest_audit_batch_serialization;
+pub mod manifest_audit_batch_exporter;
+pub mod manifest_audit_batch_importer;
+pub mod manifest_audit_batch_integrity;
+pub mod manifest_audit_batch_chain;
+pub mod manifest_audit_chain_codec;
