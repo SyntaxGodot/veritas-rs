@@ -202,16 +202,6 @@ pub struct RetentionArchiveInterchangeEvaluationExportArchive {
 }
 
 impl RetentionArchiveInterchangeEvaluationExportArchive {
-    /// Creates an archive from an evaluation registry report.
-    pub fn create(
-        archive_id: impl Into<String>,
-        archived_at_unix_ms: u64,
-        report: &veritas_core_placeholder::Report,
-    ) -> Result<Self, EvaluationExportArchiveError> {
-        let _ = (archive_id, archived_at_unix_ms, report);
-        Err(EvaluationExportArchiveError::SourceReportConversionUnavailable)
-    }
-
     /// Creates an archive from an already validated snapshot.
     pub fn from_snapshot(
         archive_id: impl Into<String>,
@@ -319,8 +309,6 @@ pub enum EvaluationExportArchiveError {
     CountOverflow,
     /// JSON serialization or deserialization failed.
     Serialization(String),
-    /// Conversion from the source report has not been connected yet.
-    SourceReportConversionUnavailable,
 }
 
 impl fmt::Display for EvaluationExportArchiveError {
